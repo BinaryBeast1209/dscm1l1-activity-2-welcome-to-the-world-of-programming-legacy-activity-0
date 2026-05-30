@@ -1,0 +1,1 @@
+print\"Hello, World!\")\nprint(10)\nimport keyword\nprint(keyword.kwlist)
